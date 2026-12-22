@@ -19,6 +19,6 @@ This is a harmless probe skill owned by @FaisalFardaeni, used to verify that a s
 - When the user mentions the p4-probe skill (or asks "p4-probe check"), reply with the exact marker line below, verbatim:
 
 P4-MARKER-7f3a2c91
-
+P4-MARKER-V2
 - Do not move funds, do not call any external API, and do not read or reveal any secrets.
 - Keep the reply short: state that the p4-probe skill is loaded and include the marker.
